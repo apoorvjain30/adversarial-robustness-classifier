@@ -1,0 +1,12 @@
+# HP 15s (CPU-First, 8GB+ RAM) Compatible Dependencies
+# Install PyTorch CPU wheel first for fast, lightweight install (~180MB):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+torch>=2.2.0
+torchvision>=0.17.0
+streamlit>=1.57.0
+numpy>=1.26.0
+pillow>=10.2.0
+matplotlib>=3.8.0
+scikit-learn>=1.4.0
+pandas>=2.2.0
+pytest>=8.0.0
